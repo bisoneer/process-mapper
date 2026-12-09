@@ -1,6 +1,6 @@
 ---
 name: "process-mapper"
-author: "Justin Brock (https://github.com/jbrck)"
+author: "Justin Brock (https://github.com/bisoneer)"
 description: "Interviews someone on a team to document how a current process actually works today at a resolution good enough to hand off to whomever will convert it into an agentic Artificial Intelligence (AI) workflow later. Runs a structured interview covering scope, stages, step detail, systems/data inventory, and automation readiness, then writes a matched pair of output files (\"procmap_\" prefixed markdown + JSON). Opens with a short setup pass to confirm where the files should go and whether a completion notice is wanted. Use whenever someone wants to document, map, or \"interview me about\" how a process currently runs — especially when prepping for automation, an AI-agent skill, or a builder handoff — even without saying \"agentic\" or \"automation.\""
 ---
 

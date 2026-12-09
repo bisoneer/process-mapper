@@ -2,7 +2,7 @@
 
 ## Provenance
 
-**process-mapper** is an original skill by **Justin Brock** (https://github.com/jbrck), MIT-licensed (see `LICENSE`).
+**process-mapper** is an original skill by **Justin Brock** (https://github.com/bisoneer), MIT-licensed (see `LICENSE`).
 
 This skill was written for teams to document real business processes at a resolution an agentic orchestration builder can convert into agentic AI workflows. It is configurable via `PROCMAP_*` environment variables and is named `process-mapper` so it works in any environment (Hermes, Claude co-work, Grok, Cursor, or any terminal agent).
 
